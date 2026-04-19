@@ -2,6 +2,12 @@
 
 A small macOS menu-bar app that keeps the pointer moving after the mouse has been idle. It posts real macOS mouse-move events so browsers and web apps can observe coordinate changes.
 
+## Demo
+
+![Tiny Mouse Jiggler menu bar demo](images/demo_1.gif)
+
+![Browser coordinate movement demo](images/demo_2.gif)
+
 ## Behavior
 
 - Starts enabled.
