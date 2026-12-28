@@ -1,4 +1,4 @@
-# Tiny Mouse Jiggler
+# Tiny Mouse Jiggler <!-- agentfence-smoke-test -->
 
 A small macOS menu-bar app that keeps the pointer moving after the mouse has been idle. It posts real macOS mouse-move events so browsers and web apps can observe coordinate changes.
 
